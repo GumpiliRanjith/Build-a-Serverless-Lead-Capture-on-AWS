@@ -193,4 +193,3 @@ Skills Demonstrated
 * REST APIs
 * Event-Driven Processing
 
-This project is portfolio-ready and showcases practical AWS skills that are commonly used in production serverless applications. It will make a strong addition to your GitHub and LinkedIn profile.
